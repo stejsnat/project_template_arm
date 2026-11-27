@@ -49,6 +49,21 @@ python "projekt 2.0/sonnendach_projekt.py"
 
 Das Skript schreibt seine Ergebnisse immer in diesen Projektordner.
 
+## Sunny: PV-Spiel
+
+Das Spiel nutzt eine zufällige Auswahl von bis zu 30 Dachflächen aus
+`solar_winterthur_stadt_clean.csv`. Die angezeigten kWh/Jahr sind die
+modellierten BFE-Potenzialwerte, keine Messungen realer Anlagen.
+
+```bash
+python -m pip install -r "projekt 2.0/requirements.txt"
+python "projekt 2.0/winterthur_pv_game.py"
+```
+
+Mit der Leertaste fliegt der Vogel höher. Entdeckte Dächer aktivieren eine
+virtuelle PV-Anlage; Sonnenpunkte geben Zusatzpunkte. `R` startet nach dem
+Spielende eine neue Runde, `Esc` beendet das Spiel.
+
 ## PostgreSQL (Zusatzpunkt)
 
 Standardmässig wird SQLite lokal verwendet. Für eine Demonstration mit
@@ -84,7 +99,7 @@ werden in beiden Modi aus Python ausgeführt.
 | Interpretation | dynamische Ergebnisinterpretation und dokumentierte Einschränkungen |
 | Geografische Daten | LV95-Geometrien, nach WGS84 transformierte interaktive Karte |
 | Statistischer Zusatztest | Spearman-Rangkorrelation inklusive p-Wert |
-| Kreativität | interaktives Offline-Quiz und animierter Vogel im Analyse-Notebook |
+| Kreativität | interaktives Offline-Quiz, Vogel-Animationen und Sunny-PV-Spiel |
 | Mehrere Modelle | zwei Regressionsmodelle, verglichen mit Median-Baseline |
 
 Die Modellmerkmale sind Fläche, Neigung und zirkuläre Kodierung der
@@ -96,6 +111,7 @@ gebäudeweise.
 
 - `sonnendach_projekt.ipynb` — Analyse, Visualisierungen und Modellierung
 - `sonnendach_projekt.py` — ausführbare Skriptfassung
+- `winterthur_pv_game.py` — Pygame-Spiel mit den BFE-Dachpotenzialwerten
 - `quiz_dozent.html` — interaktives Quiz mit Auswertung und Erklärungen
 - `praesentation.md` — Folienstruktur, Videoplan und Bewertungsnachweise
 - `solar_winterthur_stadt_raw.csv` — Rohdaten für die ganze Gemeinde
