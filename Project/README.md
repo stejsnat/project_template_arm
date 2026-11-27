@@ -59,6 +59,7 @@ Nach dem Ausführen liegen in diesem Ordner:
 | Nicht-grafische und grafische EDA | Kennzahlen, Tabellen, Verteilungen, Heatmap |
 | Regressionsmodell und Evaluation | Lineare Regression und Random Forest; R², RMSE, MAE |
 | Interpretation | automatisch ausgegebene Einordnung der Modellmetriken und Grenzen |
+| Kreativität | animierter Vogel fliegt im Analyse-Notebook durch die Seite |
 | Geografische Daten | LV95-Dachgeometrien, WGS84-Folium-Karte |
 | Statistischer Zusatztest | Spearman-Korrelation mit p-Wert |
 | Mehrere Prognosemodelle | zwei Modelle plus Median-Baseline |

@@ -84,7 +84,7 @@ werden in beiden Modi aus Python ausgeführt.
 | Interpretation | dynamische Ergebnisinterpretation und dokumentierte Einschränkungen |
 | Geografische Daten | LV95-Geometrien, nach WGS84 transformierte interaktive Karte |
 | Statistischer Zusatztest | Spearman-Rangkorrelation inklusive p-Wert |
-| Kreativität | interaktives Offline-Quiz für die Lehrperson (`quiz_dozent.html`) |
+| Kreativität | interaktives Offline-Quiz und animierter Vogel im Analyse-Notebook |
 | Mehrere Modelle | zwei Regressionsmodelle, verglichen mit Median-Baseline |
 
 Die Modellmerkmale sind Fläche, Neigung und zirkuläre Kodierung der

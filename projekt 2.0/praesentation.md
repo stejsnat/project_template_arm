@@ -82,7 +82,7 @@ einfügen; Zugangsdaten und personenbezogene Daten ausblenden.
 | Modellierung | Merkmalsdefinition und gebäudeweiser Train/Test-Split |
 | Modellevaluation | Vergleichstabelle für beide Modelle und Median-Baseline mit R², RMSE, MAE |
 | Ergebnisinterpretation | dynamische Schlussfolgerung plus Grenzen / keine Kausalitätsbehauptung |
-| Kreativität | Quizseite, beantwortete Quizfrage und automatische Auswertung |
+| Kreativität | Quizseite sowie fliegender Vogel im Notebook; Animation kurz zeigen |
 | Präsentation | PDF-Folien und Videodatei in der vorgesehenen Dauer |
 
 ## Moodle-Checkliste
